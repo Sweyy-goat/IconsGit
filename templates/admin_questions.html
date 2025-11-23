@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family:sans-serif;width:60%;margin:auto;">
+<h2>Manage Questions</h2>
+
+<form method="POST">
+    <input type="text" name="question_text" placeholder="Add Question" style="width:80%;padding:5px;">
+    <button style="padding:5px;">Add</button>
+</form>
+<br>
+
+<table border="1" style="width:100%;text-align:center;">
+<tr><th>ID</th><th>Question</th><th>Action</th></tr>
+{% for q in questions %}
+<tr>
+<td>{{q.question_id}}</td>
+<td>{{q.question_text}}</td>
+<td><a href="?delete_id={{q.question_id}}" style="color:red;">Delete</a></td>
+</tr>
+{% endfor %}
+</table>
+
+<br>
+<a href="/" style="color:blue;">Back</a>
+</body>
+</html>

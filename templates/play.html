@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family:sans-serif;display:flex;justify-content:center;align-items:center;height:100vh;">
+    <form method="POST" action="/save" style="text-align:center;padding:20px;border:1px solid #aaa;">
+        <h3>{{question.question_text}}</h3>
+        <input type="hidden" name="question_id" value="{{question.question_id}}">
+        <button name="answer" value="Yes" style="margin:10px;">Yes</button>
+        <button name="answer" value="No" style="margin:10px;">No</button>
+        <button name="answer" value="Maybe" style="margin:10px;">Maybe</button>
+    </form>
+</body>
+</html>

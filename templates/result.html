@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<body style="font-family:sans-serif;text-align:center;margin-top:100px;">
+    {% if result %}
+    <h1>I guess: {{result.name}}</h1>
+    <p>{{result.description}}</p>
+    {% else %}
+    <h1>Unable to guess 😅</h1>
+    {% endif %}
+    <a href="/" style="color:blue;">Play Again</a>
+</body>
+</html>
